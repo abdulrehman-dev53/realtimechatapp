@@ -8,7 +8,8 @@ export const sendMessage = async (req, res) => {
     const message = await Message.create({ senderId, receiverId, text });
     res.status(201).json(message);
   } catch (error) {
-    res.status(500).json({ error: "Failed to send message" });
+    res.status(500).json({ error: "Failed to send message" }
+                        );
   }
 };
 
